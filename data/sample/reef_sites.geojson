@@ -1,0 +1,228 @@
+{
+  "type": "FeatureCollection",
+  "name": "reef_bleaching_watch_ph_sample_sites",
+  "crs_note": "WGS84 longitude, latitude",
+  "data_status": "synthetic_sample",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "region": "Mimaropa",
+        "province": "Palawan",
+        "municipality": "Cagayancillo",
+        "mpa_status": "UNESCO World Heritage / Natural Park",
+        "mmm_c": 29.4,
+        "notes": "Offshore atoll reefs in the Sulu Sea. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "region": "Mimaropa",
+        "province": "Occidental Mindoro",
+        "municipality": "Sablayan",
+        "mpa_status": "Natural Park",
+        "mmm_c": 29.6,
+        "notes": "Largest contiguous reef in the Philippines. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "region": "Calabarzon",
+        "province": "Batangas",
+        "municipality": "Mabini",
+        "mpa_status": "Municipal MPAs / dive tourism area",
+        "mmm_c": 29.8,
+        "notes": "Fringing reefs popular with divers. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "region": "Calabarzon / Mimaropa",
+        "province": "Batangas / Oriental Mindoro",
+        "municipality": "Verde Island",
+        "mpa_status": "Globally significant marine corridor",
+        "mmm_c": 29.7,
+        "notes": "High-biodiversity passage between Luzon and Mindoro. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "region": "Central Visayas",
+        "province": "Bohol",
+        "municipality": "Panglao",
+        "mpa_status": "Municipal MPAs",
+        "mmm_c": 29.5,
+        "notes": "Panglao Island fringing reefs. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "region": "Mimaropa",
+        "province": "Palawan",
+        "municipality": "El Nido",
+        "mpa_status": "Managed resource protected area",
+        "mmm_c": 29.5,
+        "notes": "Limestone island reefs in Bacuit Bay. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "region": "Central Visayas",
+        "province": "Negros Oriental",
+        "municipality": "Dauin",
+        "mpa_status": "Community marine sanctuary",
+        "mmm_c": 29.45,
+        "notes": "Community-managed sanctuary off Dauin. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "region": "Mimaropa",
+        "province": "Oriental Mindoro",
+        "municipality": "Puerto Galera",
+        "mpa_status": "UNESCO Man and Biosphere Reserve",
+        "mmm_c": 29.75,
+        "notes": "Northern Mindoro reefs facing Verde Island Passage. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "region": "Caraga",
+        "province": "Surigao del Norte",
+        "municipality": "Del Carmen",
+        "mpa_status": "Protected landscape and seascape",
+        "mmm_c": 29.35,
+        "notes": "Pacific-facing reefs and lagoons. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "region": "Northern Mindanao",
+        "province": "Camiguin",
+        "municipality": "Mambajao",
+        "mpa_status": "Municipal sanctuaries",
+        "mmm_c": 29.4,
+        "notes": "Volcanic island fringing reefs. Sample metrics are synthetic.",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2767 @@
+{
+  "type": "FeatureCollection",
+  "name": "reef_bleaching_watch_ph_sample_sst_dhw",
+  "data_status": "synthetic_sample",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.1,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.3,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.5,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.7,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.9,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.5,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-11-04",
+        "sst_c": 30.2,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.8,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-11-11",
+        "sst_c": 30.4,
+        "mmm_c": 29.4,
+        "hotspot_c": 1.0,
+        "dhw_c_weeks": 1.0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-11-18",
+        "sst_c": 30.5,
+        "mmm_c": 29.4,
+        "hotspot_c": 1.1,
+        "dhw_c_weeks": 2.1,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-11-25",
+        "sst_c": 30.55,
+        "mmm_c": 29.4,
+        "hotspot_c": 1.15,
+        "dhw_c_weeks": 3.25,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-12-02",
+        "sst_c": 30.6,
+        "mmm_c": 29.4,
+        "hotspot_c": 1.2,
+        "dhw_c_weeks": 4.45,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-12-09",
+        "sst_c": 30.5,
+        "mmm_c": 29.4,
+        "hotspot_c": 1.1,
+        "dhw_c_weeks": 5.55,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          8.85
+        ]
+      },
+      "properties": {
+        "site_id": "tubbataha",
+        "name": "Tubbataha Reefs Natural Park",
+        "observed_at": "2026-12-16",
+        "sst_c": 30.45,
+        "mmm_c": 29.4,
+        "hotspot_c": 1.05,
+        "dhw_c_weeks": 6.6,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.2,
+        "mmm_c": 29.6,
+        "hotspot_c": -0.4,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.35,
+        "mmm_c": 29.6,
+        "hotspot_c": -0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.5,
+        "mmm_c": 29.6,
+        "hotspot_c": -0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.7,
+        "mmm_c": 29.6,
+        "hotspot_c": 0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.85,
+        "mmm_c": 29.6,
+        "hotspot_c": 0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-11-04",
+        "sst_c": 30.0,
+        "mmm_c": 29.6,
+        "hotspot_c": 0.4,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-11-11",
+        "sst_c": 30.2,
+        "mmm_c": 29.6,
+        "hotspot_c": 0.6,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-11-18",
+        "sst_c": 30.4,
+        "mmm_c": 29.6,
+        "hotspot_c": 0.8,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-11-25",
+        "sst_c": 30.55,
+        "mmm_c": 29.6,
+        "hotspot_c": 0.95,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-12-02",
+        "sst_c": 30.7,
+        "mmm_c": 29.6,
+        "hotspot_c": 1.1,
+        "dhw_c_weeks": 1.1,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-12-09",
+        "sst_c": 30.75,
+        "mmm_c": 29.6,
+        "hotspot_c": 1.15,
+        "dhw_c_weeks": 2.25,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48,
+          12.66
+        ]
+      },
+      "properties": {
+        "site_id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "observed_at": "2026-12-16",
+        "sst_c": 30.8,
+        "mmm_c": 29.6,
+        "hotspot_c": 1.2,
+        "dhw_c_weeks": 3.45,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.4,
+        "mmm_c": 29.8,
+        "hotspot_c": -0.4,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.5,
+        "mmm_c": 29.8,
+        "hotspot_c": -0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.55,
+        "mmm_c": 29.8,
+        "hotspot_c": -0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.6,
+        "mmm_c": 29.8,
+        "hotspot_c": -0.2,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.7,
+        "mmm_c": 29.8,
+        "hotspot_c": -0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-11-04",
+        "sst_c": 29.75,
+        "mmm_c": 29.8,
+        "hotspot_c": -0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-11-11",
+        "sst_c": 29.85,
+        "mmm_c": 29.8,
+        "hotspot_c": 0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-11-18",
+        "sst_c": 29.9,
+        "mmm_c": 29.8,
+        "hotspot_c": 0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-11-25",
+        "sst_c": 30.0,
+        "mmm_c": 29.8,
+        "hotspot_c": 0.2,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-12-02",
+        "sst_c": 30.05,
+        "mmm_c": 29.8,
+        "hotspot_c": 0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-12-09",
+        "sst_c": 30.1,
+        "mmm_c": 29.8,
+        "hotspot_c": 0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.88,
+          13.76
+        ]
+      },
+      "properties": {
+        "site_id": "anilao",
+        "name": "Anilao Reefs",
+        "observed_at": "2026-12-16",
+        "sst_c": 30.15,
+        "mmm_c": 29.8,
+        "hotspot_c": 0.35,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.4,
+        "mmm_c": 29.7,
+        "hotspot_c": -0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.6,
+        "mmm_c": 29.7,
+        "hotspot_c": -0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.9,
+        "mmm_c": 29.7,
+        "hotspot_c": 0.2,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-10-21",
+        "sst_c": 30.2,
+        "mmm_c": 29.7,
+        "hotspot_c": 0.5,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-10-28",
+        "sst_c": 30.5,
+        "mmm_c": 29.7,
+        "hotspot_c": 0.8,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-11-04",
+        "sst_c": 30.8,
+        "mmm_c": 29.7,
+        "hotspot_c": 1.1,
+        "dhw_c_weeks": 1.1,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-11-11",
+        "sst_c": 31.0,
+        "mmm_c": 29.7,
+        "hotspot_c": 1.3,
+        "dhw_c_weeks": 2.4,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-11-18",
+        "sst_c": 31.1,
+        "mmm_c": 29.7,
+        "hotspot_c": 1.4,
+        "dhw_c_weeks": 3.8,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-11-25",
+        "sst_c": 31.2,
+        "mmm_c": 29.7,
+        "hotspot_c": 1.5,
+        "dhw_c_weeks": 5.3,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-12-02",
+        "sst_c": 31.15,
+        "mmm_c": 29.7,
+        "hotspot_c": 1.45,
+        "dhw_c_weeks": 6.75,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-12-09",
+        "sst_c": 31.1,
+        "mmm_c": 29.7,
+        "hotspot_c": 1.4,
+        "dhw_c_weeks": 8.15,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.55
+        ]
+      },
+      "properties": {
+        "site_id": "verde-island-passage",
+        "name": "Verde Island Passage",
+        "observed_at": "2026-12-16",
+        "sst_c": 31.05,
+        "mmm_c": 29.7,
+        "hotspot_c": 1.35,
+        "dhw_c_weeks": 9.5,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.1,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.4,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.15,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.35,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.2,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.25,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.3,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.2,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-11-04",
+        "sst_c": 29.28,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.22,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-11-11",
+        "sst_c": 29.32,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.18,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-11-18",
+        "sst_c": 29.35,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.15,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-11-25",
+        "sst_c": 29.3,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.2,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-12-02",
+        "sst_c": 29.28,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.22,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-12-09",
+        "sst_c": 29.25,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.77,
+          9.55
+        ]
+      },
+      "properties": {
+        "site_id": "bohol-panglao",
+        "name": "Bohol-Panglao Reefs",
+        "observed_at": "2026-12-16",
+        "sst_c": 29.22,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.28,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.2,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.4,
+        "mmm_c": 29.5,
+        "hotspot_c": -0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.55,
+        "mmm_c": 29.5,
+        "hotspot_c": 0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.7,
+        "mmm_c": 29.5,
+        "hotspot_c": 0.2,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.9,
+        "mmm_c": 29.5,
+        "hotspot_c": 0.4,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-11-04",
+        "sst_c": 30.1,
+        "mmm_c": 29.5,
+        "hotspot_c": 0.6,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-11-11",
+        "sst_c": 30.3,
+        "mmm_c": 29.5,
+        "hotspot_c": 0.8,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-11-18",
+        "sst_c": 30.45,
+        "mmm_c": 29.5,
+        "hotspot_c": 0.95,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-11-25",
+        "sst_c": 30.5,
+        "mmm_c": 29.5,
+        "hotspot_c": 1.0,
+        "dhw_c_weeks": 1.0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-12-02",
+        "sst_c": 30.55,
+        "mmm_c": 29.5,
+        "hotspot_c": 1.05,
+        "dhw_c_weeks": 2.05,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-12-09",
+        "sst_c": 30.6,
+        "mmm_c": 29.5,
+        "hotspot_c": 1.1,
+        "dhw_c_weeks": 3.15,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.39,
+          11.18
+        ]
+      },
+      "properties": {
+        "site_id": "el-nido",
+        "name": "El Nido-Bacuit Bay Reefs",
+        "observed_at": "2026-12-16",
+        "sst_c": 30.5,
+        "mmm_c": 29.5,
+        "hotspot_c": 1.0,
+        "dhw_c_weeks": 4.15,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.0,
+        "mmm_c": 29.45,
+        "hotspot_c": -0.45,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.1,
+        "mmm_c": 29.45,
+        "hotspot_c": -0.35,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.2,
+        "mmm_c": 29.45,
+        "hotspot_c": -0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.3,
+        "mmm_c": 29.45,
+        "hotspot_c": -0.15,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.4,
+        "mmm_c": 29.45,
+        "hotspot_c": -0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-11-04",
+        "sst_c": 29.5,
+        "mmm_c": 29.45,
+        "hotspot_c": 0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-11-11",
+        "sst_c": 29.55,
+        "mmm_c": 29.45,
+        "hotspot_c": 0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-11-18",
+        "sst_c": 29.6,
+        "mmm_c": 29.45,
+        "hotspot_c": 0.15,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-11-25",
+        "sst_c": 29.7,
+        "mmm_c": 29.45,
+        "hotspot_c": 0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-12-02",
+        "sst_c": 29.75,
+        "mmm_c": 29.45,
+        "hotspot_c": 0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-12-09",
+        "sst_c": 29.8,
+        "mmm_c": 29.45,
+        "hotspot_c": 0.35,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.27,
+          9.08
+        ]
+      },
+      "properties": {
+        "site_id": "apo-island",
+        "name": "Apo Island Marine Sanctuary",
+        "observed_at": "2026-12-16",
+        "sst_c": 29.85,
+        "mmm_c": 29.45,
+        "hotspot_c": 0.4,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.3,
+        "mmm_c": 29.75,
+        "hotspot_c": -0.45,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.45,
+        "mmm_c": 29.75,
+        "hotspot_c": -0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.6,
+        "mmm_c": 29.75,
+        "hotspot_c": -0.15,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.8,
+        "mmm_c": 29.75,
+        "hotspot_c": 0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-10-28",
+        "sst_c": 30.0,
+        "mmm_c": 29.75,
+        "hotspot_c": 0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-11-04",
+        "sst_c": 30.2,
+        "mmm_c": 29.75,
+        "hotspot_c": 0.45,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-11-11",
+        "sst_c": 30.4,
+        "mmm_c": 29.75,
+        "hotspot_c": 0.65,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-11-18",
+        "sst_c": 30.55,
+        "mmm_c": 29.75,
+        "hotspot_c": 0.8,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-11-25",
+        "sst_c": 30.7,
+        "mmm_c": 29.75,
+        "hotspot_c": 0.95,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-12-02",
+        "sst_c": 30.85,
+        "mmm_c": 29.75,
+        "hotspot_c": 1.1,
+        "dhw_c_weeks": 1.1,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-12-09",
+        "sst_c": 30.9,
+        "mmm_c": 29.75,
+        "hotspot_c": 1.15,
+        "dhw_c_weeks": 2.25,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          13.52
+        ]
+      },
+      "properties": {
+        "site_id": "puerto-galera",
+        "name": "Puerto Galera Reefs",
+        "observed_at": "2026-12-16",
+        "sst_c": 30.95,
+        "mmm_c": 29.75,
+        "hotspot_c": 1.2,
+        "dhw_c_weeks": 3.45,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.0,
+        "mmm_c": 29.35,
+        "hotspot_c": -0.35,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.1,
+        "mmm_c": 29.35,
+        "hotspot_c": -0.25,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.2,
+        "mmm_c": 29.35,
+        "hotspot_c": -0.15,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.25,
+        "mmm_c": 29.35,
+        "hotspot_c": -0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.3,
+        "mmm_c": 29.35,
+        "hotspot_c": -0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-11-04",
+        "sst_c": 29.4,
+        "mmm_c": 29.35,
+        "hotspot_c": 0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-11-11",
+        "sst_c": 29.5,
+        "mmm_c": 29.35,
+        "hotspot_c": 0.15,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-11-18",
+        "sst_c": 29.55,
+        "mmm_c": 29.35,
+        "hotspot_c": 0.2,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-11-25",
+        "sst_c": 29.7,
+        "mmm_c": 29.35,
+        "hotspot_c": 0.35,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-12-02",
+        "sst_c": 29.9,
+        "mmm_c": 29.35,
+        "hotspot_c": 0.55,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-12-09",
+        "sst_c": 30.1,
+        "mmm_c": 29.35,
+        "hotspot_c": 0.75,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.05,
+          9.85
+        ]
+      },
+      "properties": {
+        "site_id": "siargao",
+        "name": "Siargao Island Reefs",
+        "observed_at": "2026-12-16",
+        "sst_c": 30.2,
+        "mmm_c": 29.35,
+        "hotspot_c": 0.85,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-09-30",
+        "sst_c": 29.05,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.35,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-10-07",
+        "sst_c": 29.1,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.3,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-10-14",
+        "sst_c": 29.18,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.22,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-10-21",
+        "sst_c": 29.22,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.18,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-10-28",
+        "sst_c": 29.28,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.12,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-11-04",
+        "sst_c": 29.3,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-11-11",
+        "sst_c": 29.35,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.05,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-11-18",
+        "sst_c": 29.38,
+        "mmm_c": 29.4,
+        "hotspot_c": -0.02,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-11-25",
+        "sst_c": 29.42,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.02,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-12-02",
+        "sst_c": 29.48,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.08,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-12-09",
+        "sst_c": 29.5,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.1,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          9.17
+        ]
+      },
+      "properties": {
+        "site_id": "camiguin",
+        "name": "Camiguin Island Reefs",
+        "observed_at": "2026-12-16",
+        "sst_c": 29.55,
+        "mmm_c": 29.4,
+        "hotspot_c": 0.15,
+        "dhw_c_weeks": 0,
+        "cadence": "weekly",
+        "source": "synthetic_sample_generator",
+        "data_status": "synthetic_sample",
+        "label": "SAMPLE / SYNTHETIC \u2014 not operational satellite retrievals"
+      }
+    }
+  ]
+}
