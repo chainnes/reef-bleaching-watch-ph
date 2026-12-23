@@ -1,0 +1,43 @@
+{
+  "event": "reef_bleaching_alert_digest",
+  "source": "reef-bleaching-watch-ph",
+  "timestamp": "2026-12-16T00:00:00+00:00",
+  "sample_data": true,
+  "digest": {
+    "title": "Philippine coral reef bleaching heat-stress digest",
+    "observed_at": "2026-12-16",
+    "site_count": 10,
+    "actionable_count": 7,
+    "counts_by_level": {
+      "alert_level_2": 1,
+      "alert_level_1": 2,
+      "bleaching_warning": 2,
+      "bleaching_watch": 3,
+      "no_stress": 2
+    },
+    "highest_risk_site_id": "verde-island-passage",
+    "methodology": "Classifications follow NOAA Coral Reef Watch Bleaching Alert Area rules: HotSpot = SST - MMM; DHW accumulates HotSpot >= 1 C over 12 weeks."
+  },
+  "alerts": [
+    {
+      "site_id": "verde-island-passage",
+      "name": "Verde Island Passage",
+      "region": "Calabarzon / Mimaropa",
+      "province": "Batangas / Oriental Mindoro",
+      "latitude": 13.55,
+      "longitude": 120.95,
+      "observed_at": "2026-12-16",
+      "sst_c": 31.05,
+      "hotspot_c": 1.35,
+      "dhw_c_weeks": 9.4,
+      "alert_level": "alert_level_2",
+      "alert_label": "Bleaching Alert Level 2",
+      "effect": "Risk of reef-wide bleaching with mortality of heat-sensitive corals."
+    }
+  ],
+  "n8n": {
+    "workflow": "reef-bleaching-digest",
+    "channel": "conservation-ops",
+    "priority": "high"
+  }
+}

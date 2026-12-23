@@ -1,0 +1,23 @@
+[project]
+name = "reef-bleaching-watch-ph"
+version = "0.1.0"
+description = "GIS and remote-sensing platform for Philippine coral reef thermal stress and bleaching risk."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.115.6",
+  "uvicorn==0.34.0",
+  "pydantic==2.10.4",
+  "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["rbw*"]
