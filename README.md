@@ -145,3 +145,36 @@ tests/               Automated tests
 ## License and data note
 
 This MVP is a technical demonstration. Do not use the synthetic SST/DHW values for operational reef management decisions. For live monitoring, replace `data/sample` with documented satellite products and keep the same ingest schema.
+
+---
+
+## Portfolio summary
+
+**Reef Bleaching Watch PH** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **GIS & Remote Sensing**.
+
+A satellite coral reef thermal-stress tracker for Philippine reefs.
+
+- **Portfolio status:** Concept
+- **Live demo:** None published yet
+- **Portfolio tags:** Satellite data, Thermal stress, GIS
+- **Note:** The portfolio lists this project as a concept. Any code in this repository is an early prototype or related groundwork, not a finished product.
+
+## Tech stack
+
+- Satellite data
+- Thermal stress
+- GIS
+
+## Usage
+
+1. Run the pipeline on the sample data.
+2. Open the dashboard to see reef sites and alerts.
+
+## Roadmap
+
+- Connect live satellite sea-surface temperature data
+- Public demo deployment
+
+## Author
+
+Charlene Cordero — [charlenecordero.com](https://charlenecordero.com) · [Portfolio](https://charlenecordero.com/portfolio) · GitHub [@chainnes](https://github.com/chainnes)
